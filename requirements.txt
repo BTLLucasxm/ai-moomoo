@@ -1,0 +1,6 @@
+moomoo-api
+pandas
+pyyaml
+python-dotenv
+openai
+google-generativeai

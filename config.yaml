@@ -1,0 +1,27 @@
+symbols:
+  - US.AMD
+  - US.NVDA
+  - US.ORCL
+  - US.TSLA
+  - US.META
+  - US.MSFT
+  - US.GOOGL
+  - US.AMZN
+  - US.PLTR
+  - US.AVGO
+
+scan:
+  mode: once
+  min_score: 70
+
+moomoo:
+  host: "127.0.0.1"
+  port: 11111
+
+openai:
+  model: "gpt-5.4"
+
+analysis:
+  horizon: "未来几天到1-2周"
+  style: "short_term_trading"
+  max_candidates: 5
